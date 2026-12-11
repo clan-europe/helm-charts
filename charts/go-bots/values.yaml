@@ -48,6 +48,7 @@ pocketbase:
 #     R2_ACCOUNT_ID: "abc123"
 #     R2_FILES_BUCKET: "clan-europe-files"
 #     CDN_URL: "https://cdn.claneurope.cc"
+#     BACKOFFICE_URL: "https://office.claneurope.cc"
 
 # event:
 #   config:

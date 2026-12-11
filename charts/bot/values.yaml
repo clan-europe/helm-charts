@@ -70,6 +70,8 @@ config:
   R2_FILES_BUCKET: ""
   # CDN base URL used when generating apply/image links (bot-only)
   CDN_URL: ""
+  # Backoffice base URL used in bot links (inactivity reports)
+  BACKOFFICE_URL: "https://office.claneurope.cc"
   API_LISTEN_HOST: "0.0.0.0"
   API_LISTEN_PORT: "3000"
 
