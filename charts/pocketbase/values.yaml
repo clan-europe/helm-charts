@@ -45,14 +45,17 @@ affinity: {}
 
 extraEnv: []
 
-# PocketBase reads no application env vars — config is CLI-driven.
-# The chart renders no ConfigMap or Secret unless existingSecret is set.
-config: {}
+# Non-sensitive configuration — mounted as a ConfigMap.
+# Only the inactivity report schedule is read from the environment; the rest of
+# PocketBase is CLI-driven. All values must be strings (Helm quotes them).
+config:
+  # Monthly (1st) inactivity report, 00:00 UTC (PocketBase cron runs in UTC,
+  # so no CRON_TZ prefix).
+  INACTIVITY_CHECK_SCHEDULE: "0 0 1 * *"
 
 secrets:
   # Set to the name of a pre-existing Secret to mount it via envFrom.
-  # Useful when you need to inject env vars (e.g. via sealed-secrets) even though
-  # PocketBase itself reads no env vars by default.
+  # Useful when you need to inject env vars (e.g. via sealed-secrets).
   existingSecret: ""
 
 # Persistent storage for /opt/app/pb_data (SQLite DB + file uploads).

@@ -74,6 +74,16 @@ config:
   BACKOFFICE_URL: "https://office.claneurope.cc"
   API_LISTEN_HOST: "0.0.0.0"
   API_LISTEN_PORT: "3000"
+  # Scheduled jobs (robfig cron, "CRON_TZ=UTC" pins the timezone).
+  # All run at 00:00 UTC, on the same cadence as the bot's defaults.
+  # Daily: trial reminders / expiry review
+  TRIAL_CHECK_SCHEDULE: "CRON_TZ=UTC 0 0 * * *"
+  # Daily: veteran milestone points + celebration
+  VETERAN_POINTS_SCHEDULE: "CRON_TZ=UTC 0 0 * * *"
+  # Daily: gear check reminders / expiry
+  GEARCHECK_CHECK_SCHEDULE: "CRON_TZ=UTC 0 0 * * *"
+  # Monthly (1st): Nitro booster points
+  NITRO_REMINDER_SCHEDULE: "CRON_TZ=UTC 0 0 1 * *"
 
 # Sensitive values — mounted as a Kubernetes Secret.
 # Use existingSecret to reference a pre-created Secret (e.g. sealed-secrets) instead.
