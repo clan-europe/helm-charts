@@ -2,8 +2,8 @@ apiVersion: v2
 name: pocketbase
 description: Helm chart for the Clan Europe PocketBase backend
 type: application
-version: 0.1.44
-appVersion: "v0.28.2"
+version: 0.1.45
+appVersion: "v0.29.0"
 dependencies:
   - name: common
     version: "0.1.10"
