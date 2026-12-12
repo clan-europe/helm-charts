@@ -52,11 +52,16 @@ config:
   # Monthly (1st) inactivity report, 00:00 UTC (PocketBase cron runs in UTC,
   # so no CRON_TZ prefix).
   INACTIVITY_CHECK_SCHEDULE: "0 0 1 * *"
+  CDN_URL: ""
+  R2_ACCOUNT_ID: ""
+  R2_FILES_BUCKET: ""
 
 secrets:
   # Set to the name of a pre-existing Secret to mount it via envFrom.
   # Useful when you need to inject env vars (e.g. via sealed-secrets).
   existingSecret: ""
+  R2_ACCESS_KEY_ID: ""
+  R2_ACCESS_KEY_SECRET: ""
 
 # Persistent storage for /opt/app/pb_data (SQLite DB + file uploads).
 # PocketBase is a stateful app; this is backed by a StatefulSet + volumeClaimTemplate.
