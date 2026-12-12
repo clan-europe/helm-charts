@@ -84,6 +84,8 @@ config:
   GEARCHECK_CHECK_SCHEDULE: "CRON_TZ=UTC 0 0 * * *"
   # Monthly (1st): Nitro booster points
   NITRO_REMINDER_SCHEDULE: "CRON_TZ=UTC 0 0 1 * *"
+  # Daily: scheduled message in the general channel (bot default 18:00 UTC)
+  SCHEDULED_MESSAGES_SCHEDULE: "CRON_TZ=UTC 0 18 * * *"
 
 # Sensitive values — mounted as a Kubernetes Secret.
 # Use existingSecret to reference a pre-created Secret (e.g. sealed-secrets) instead.
