@@ -74,7 +74,7 @@ config:
   BACKOFFICE_URL: "https://office.claneurope.cc"
   # Full Dink plugin config JSON served at https://bot.claneurope.cc/api/dink-config
   # (Dink "Dynamic Config URL"). Empty = endpoint returns 404.
-  DINK_CONFIG: '{"lootEnabled":true,"lootWebhook":"https://bot.claneurope.cc/api/webhook/loot","lootSendImage":true,"minLootValue":1000000,"lootImageMinValue":1000000,"collectionLogEnabled":true,"collectionWebhook":"https://bot.claneurope.cc/api/webhook/collection-log","collectionSendImage":true,"deathEnabled":true,"deathWebhook":"https://bot.claneurope.cc/api/webhook/deaths","deathSendImage":true}'
+  DINK_CONFIG: '{"lootEnabled":true,"lootWebhook":"https://bot.claneurope.cc/api/webhook/loot","lootSendImage":true,"lootIncludePlayer":false,"includeClientFrame":true,"minLootValue":1000000,"lootImageMinValue":1000000,"collectionLogEnabled":true,"collectionWebhook":"https://bot.claneurope.cc/api/webhook/collection-log","collectionSendImage":true,"deathEnabled":true,"deathWebhook":"https://bot.claneurope.cc/api/webhook/deaths","deathSendImage":true}'
   API_LISTEN_HOST: "0.0.0.0"
   API_LISTEN_PORT: "3000"
   # Scheduled jobs (robfig cron, "CRON_TZ=UTC" pins the timezone).
