@@ -2,8 +2,8 @@ apiVersion: v2
 name: event
 description: Helm chart for the Clan Europe event management Discord bot
 type: application
-version: 0.1.61
-appVersion: "v1.3.1"
+version: 0.1.62
+appVersion: "v1.4.0"
 dependencies:
   - name: common
     version: "0.1.10"
