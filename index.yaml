@@ -2,6 +2,20 @@ apiVersion: v1
 entries:
   bot:
   - apiVersion: v2
+    appVersion: v1.3.0
+    created: "2026-12-14T19:07:36.710982928Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: 0.1.10
+    description: Helm chart for the Clan Europe main Discord bot
+    digest: e5a63f0a3b9f9418aad22633989b6fc2a8c8b61b174a3866a237c5a9b6d6cbb1
+    name: bot
+    type: application
+    urls:
+    - https://github.com/clan-europe/helm-charts/releases/download/bot-0.1.60/bot-0.1.60.tgz
+    version: 0.1.60
+  - apiVersion: v2
     appVersion: v1.2.1
     created: "2026-12-14T17:08:42.724105119Z"
     dependencies:
@@ -917,6 +931,20 @@ entries:
     version: 0.1.7
   event:
   - apiVersion: v2
+    appVersion: v1.3.0
+    created: "2026-12-14T19:07:36.924788099Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: 0.1.10
+    description: Helm chart for the Clan Europe event management Discord bot
+    digest: ddc8cae3f0a172b674c5b13d011967789e98016568b8e974313f3f9de8ee6a60
+    name: event
+    type: application
+    urls:
+    - https://github.com/clan-europe/helm-charts/releases/download/event-0.1.60/event-0.1.60.tgz
+    version: 0.1.60
+  - apiVersion: v2
     appVersion: v1.2.1
     created: "2026-12-14T17:08:43.000191795Z"
     dependencies:
@@ -1701,6 +1729,30 @@ entries:
     - https://github.com/clan-europe/helm-charts/releases/download/event-0.1.4/event-0.1.4.tgz
     version: 0.1.4
   go-bots:
+  - apiVersion: v2
+    appVersion: v1.3.0
+    created: "2026-12-14T19:07:37.155842624Z"
+    dependencies:
+    - condition: bot.enabled
+      name: bot
+      repository: file://../bot
+      version: 0.1.60
+    - condition: event.enabled
+      name: event
+      repository: file://../event
+      version: 0.1.60
+    - condition: pocketbase.enabled
+      name: pocketbase
+      repository: file://../pocketbase
+      version: 0.1.60
+    description: Umbrella chart deploying the full Clan Europe Golang Discord stack
+      (bot + event + pocketbase)
+    digest: 0b030ae7e90d2acf368a42f5f74e6ad1dcf2471155ac676d57ad2552124417e0
+    name: go-bots
+    type: application
+    urls:
+    - https://github.com/clan-europe/helm-charts/releases/download/go-bots-0.1.60/go-bots-0.1.60.tgz
+    version: 0.1.60
   - apiVersion: v2
     appVersion: v1.2.1
     created: "2026-12-14T17:08:43.289079528Z"
@@ -3112,6 +3164,20 @@ entries:
     version: 0.1.7
   pocketbase:
   - apiVersion: v2
+    appVersion: v1.3.0
+    created: "2026-12-14T19:07:37.40107923Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: 0.1.10
+    description: Helm chart for the Clan Europe PocketBase backend
+    digest: 5c225ff3fb8913989d2f5b2f9189026a76bd7e30019735767bd3cc9c94c6f3cd
+    name: pocketbase
+    type: application
+    urls:
+    - https://github.com/clan-europe/helm-charts/releases/download/pocketbase-0.1.60/pocketbase-0.1.60.tgz
+    version: 0.1.60
+  - apiVersion: v2
     appVersion: v1.2.1
     created: "2026-12-14T17:08:43.544216773Z"
     dependencies:
@@ -3895,4 +3961,4 @@ entries:
     urls:
     - https://github.com/clan-europe/helm-charts/releases/download/pocketbase-0.1.4/pocketbase-0.1.4.tgz
     version: 0.1.4
-generated: "2026-12-14T17:08:43.545305725Z"
+generated: "2026-12-14T19:07:37.402228659Z"
